@@ -1,0 +1,41 @@
+defaults:
+  - dp3_rmd_action
+  - _self_
+
+name: train_rmd_action_v0
+exp_name: rmd_action_v0_orthogonal_bridge
+training:
+  seed: 0
+  num_epochs: 3000
+  checkpoint_every: 100
+  resume: true
+logging:
+  mode: disabled
+rmd_action:
+  v0_consistent_bridge_enabled: true
+  logsnr_split_mode: steps
+  custom_timesteps: [75, 50, 25, 0]
+  train_custom_timestep_choices: null
+  candidate_steps: 4
+  low_steps: 2
+  high_steps: 2
+  k_low_ratio: 0.5
+  downsample_mode: orthogonal
+  reinject_mode: forward
+  reinject_sigma_scale: 1.0
+  reinject_alpha: 0.0
+  use_predicted_noise_reinject: false
+  adaptive_sigma_enabled: false
+  target_source: demo
+  warm_start_enabled: false
+  geo_condition_enabled: false
+  contact_context_enabled: false
+  dynamic_boundary_enabled: false
+  dynamic_budget_enabled: false
+  dynamic_nfe_enabled: false
+  self_stopping_enabled: false
+  difficulty_allocator_enabled: false
+  empirical_dual_gate_enabled: false
+  analytic_dual_gate_enabled: false
+  rejection_enabled: false
+  runtime_diagnostics_level: light

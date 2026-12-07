@@ -1,0 +1,16 @@
+defaults:
+  - dp3_rmd_action_v10
+  - _self_
+
+name: train_rmd_action_v13
+exp_name: v13_v10_fixed_one_one
+policy:
+  _target_: diffusion_policy_3d.policy.rmd_action_v13.RMDActionV13
+  v10_selector_path: null
+  v10_selector_required: null
+  v10_force_path: null
+  v13_training_variant: main
+training:
+  seed: 1
+logging:
+  mode: disabled

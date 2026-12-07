@@ -1,0 +1,9 @@
+task,method,successes,trials,forward_p50_ms,demonstrations
+cube_table_to_tray,Ortho2Policy,18,20,5.87,50
+cube_table_to_tray,DP3,14,20,41.64,50
+cylinder_table_to_tray,Ortho2Policy,20,20,6.93,50
+cylinder_table_to_tray,DP3,16,20,40.50,50
+cuboid_table_to_tray,Ortho2Policy,17,20,7.33,50
+cuboid_table_to_tray,DP3,12,20,42.19,50
+cube_to_drawer_and_close,Ortho2Policy,19,20,4.98,20
+cube_to_drawer_and_close,DP3,14,20,41.37,20

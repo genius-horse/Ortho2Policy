@@ -1,0 +1,16 @@
+order,task
+1,adroit_door
+2,adroit_pen
+3,metaworld_bin-picking
+4,metaworld_coffee-push
+5,metaworld_hand-insert
+6,metaworld_handle-pull
+7,metaworld_handle-pull-side
+8,metaworld_lever-pull
+9,metaworld_peg-insert-side
+10,metaworld_pick-out-of-hole
+11,metaworld_reach-wall
+12,metaworld_shelf-place
+13,metaworld_pick-place-wall
+14,metaworld_box-close
+15,metaworld_dial-turn

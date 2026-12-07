@@ -1,0 +1,74 @@
+{
+  "schema": "piper_real_candidate_v1",
+  "purpose": "full_offline_training_candidate_not_hardware_accepted",
+  "task": "cube_table_to_tray",
+  "camera_mount": "fixed_external",
+  "expected_camera_serial": "SET_CAMERA_SERIAL",
+  "sampling_hz": 20,
+  "camera_max_age_ms": 75,
+  "feedback_max_age_ms": 30,
+  "target_max_age_ms": 100,
+  "point_count": 512,
+  "fps_candidates": 4096,
+  "depth_pixel_roi": [
+    130,
+    240,
+    560,
+    480
+  ],
+  "depth_min_m": 0.15,
+  "depth_max_m": 1.5,
+  "point_frame": "fixed_depth_camera_optical",
+  "point_sampling": "deterministic_random_candidates_then_farthest_point_sampling",
+  "split_seed": 20261104,
+  "validation_episodes": 5,
+  "test_episodes": 5,
+  "split_unit": "source_episode",
+  "horizon": 4,
+  "observation_frames": 2,
+  "executed_action_indices": [
+    1,
+    2,
+    3
+  ],
+  "action_order": [
+    "target_J1_rad",
+    "target_J2_rad",
+    "target_J3_rad",
+    "target_J4_rad",
+    "target_J5_rad",
+    "target_J6_rad",
+    "target_gripper_width_m"
+  ],
+  "state_order": [
+    "feedback_J1_rad",
+    "feedback_J2_rad",
+    "feedback_J3_rad",
+    "feedback_J4_rad",
+    "feedback_J5_rad",
+    "feedback_J6_rad",
+    "feedback_gripper_width_m"
+  ],
+  "joint_raw_to_radian": "raw * pi / 180000",
+  "gripper_raw_to_meter": "raw * 1e-6",
+  "gripper_nominal_range_m": [
+    0.0,
+    0.1
+  ],
+  "gripper_out_of_range_policy": "retain_original_target_and_flag_no_dataset_clipping",
+  "training_seed": 0,
+  "epochs_dp3": 3000,
+  "epochs_ortho2policy": 3000,
+  "batch_size": 128,
+  "checkpoint_every_epochs": 25,
+  "validation_every_epochs": 25,
+  "learning_rate": 0.0001,
+  "warnings": [
+    "Candidate target semantics rely on standard shared-bus configuration, without ID offsets or other command sources.",
+    "Host receipt alignment is causal but is not a hardware actuation timing calibration.",
+    "Six-axis physical directions/zero positions and gripper out-of-range handling remain unverified.",
+    "Fixed camera optical coordinates are used; no camera-to-base transform is invented. The camera mount must remain fixed.",
+    "Wrist camera is retained in raw data but not fused without its hand-eye calibration; observer cameras are not policy inputs.",
+    "Offline checkpoints cannot enable robot commands. Hardware acceptance is a separate step."
+  ]
+}

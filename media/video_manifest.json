@@ -1,0 +1,51 @@
+{
+  "clips": [
+    {
+      "task": "cube_table_to_tray",
+      "camera_file": "camera_auxiliary.h5",
+      "recording_kind": "teleoperation_demonstration",
+      "action_source": "human_teleoperation",
+      "duration_s": 22.31599249,
+      "source_frames": 666,
+      "output_fps": 12,
+      "sampling_fps": 12,
+      "playback_speed": 1.0
+    },
+    {
+      "task": "cylinder_table_to_tray",
+      "camera_file": "camera_auxiliary.h5",
+      "recording_kind": "teleoperation_demonstration",
+      "action_source": "human_teleoperation",
+      "duration_s": 20.648342975,
+      "source_frames": 615,
+      "output_fps": 12,
+      "sampling_fps": 12,
+      "playback_speed": 1.0
+    },
+    {
+      "task": "cuboid_table_to_tray",
+      "camera_file": "camera_auxiliary.h5",
+      "recording_kind": "teleoperation_demonstration",
+      "action_source": "human_teleoperation",
+      "duration_s": 20.214699136,
+      "source_frames": 592,
+      "output_fps": 12,
+      "sampling_fps": 12,
+      "playback_speed": 1.0
+    },
+    {
+      "task": "cube_to_drawer_and_close",
+      "camera_file": "camera_auxiliary.h5",
+      "recording_kind": "policy_rollout",
+      "action_source": "external_policy",
+      "duration_s": 20.3482798,
+      "source_frames": 611,
+      "output_fps": 12,
+      "sampling_fps": 12,
+      "playback_speed": 1.0
+    }
+  ],
+  "shorter_tiles": "final frame held after completion",
+  "identity_of_drawer_policy": "not established by the historical recording metadata",
+  "all_recordings_are_task_examples_not_evaluation_statistics": true
+}

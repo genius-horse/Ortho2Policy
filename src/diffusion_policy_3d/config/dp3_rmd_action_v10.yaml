@@ -1,0 +1,27 @@
+defaults:
+  - dp3_rmd_action_v1
+  - _self_
+
+name: train_rmd_action_v10
+exp_name: v10_projected_sequential_risk
+policy:
+  _target_: diffusion_policy_3d.policy.rmd_action_v10.RMDActionV10
+  v1_representation_weight: 1.0
+  v10_selector_path: ''
+  v10_selector_required: false
+  v10_force_path: ''
+rmd_action:
+  lambda_low: 0.5
+  lambda_smooth: 0.0
+  train_obs_encoder: false
+  target_source: demo
+training:
+  num_epochs: 3000
+  sample_every: 100000000
+  checkpoint_every: 100
+dataloader:
+  batch_size: 128
+  num_workers: 0
+val_dataloader:
+  batch_size: 128
+  num_workers: 0

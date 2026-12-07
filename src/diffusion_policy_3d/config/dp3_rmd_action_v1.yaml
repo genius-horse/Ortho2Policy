@@ -1,0 +1,17 @@
+defaults:
+  - dp3_rmd_action_v0
+  - _self_
+
+name: train_rmd_action_v1
+exp_name: rmd_action_v1_adaptive_projection
+policy:
+  _target_: diffusion_policy_3d.policy.rmd_action_v1.RMDActionV1
+  v1_representation_weight: 1.0
+  v1_selector_path: ''
+  v1_selector_required: false
+v1_selector:
+  train_examples: 256
+  validation_examples: 64
+  epochs: 200
+  compute_price: 0.005
+  bridge_weight: 0.05

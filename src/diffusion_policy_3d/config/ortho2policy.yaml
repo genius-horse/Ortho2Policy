@@ -1,0 +1,8 @@
+defaults:
+  - dp3_rmd_action_v13
+  - _self_
+
+name: train_ortho2policy
+exp_name: ortho2policy
+policy:
+  _target_: diffusion_policy_3d.policy.ortho2_policy.Ortho2Policy

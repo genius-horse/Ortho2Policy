@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+.env
+.venv/
+wandb/
+experiments/runs/
+/paper/supplementary.pdf

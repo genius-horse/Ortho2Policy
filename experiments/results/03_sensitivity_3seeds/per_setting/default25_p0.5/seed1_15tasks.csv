@@ -1,0 +1,16 @@
+group,task,training_seed,rollout_seed,episodes,success_rate,success_percent,source_result,source_sha256,reused_from_mainline
+default25_p0.5,adroit_door,1,0,200,0.585,58.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/adroit_door.json,4a33dc7fde5e08f36a160e923cb6f42617233dfec6c22605072de94b227691c5,True
+default25_p0.5,adroit_pen,1,0,200,0.3925,39.25,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/adroit_pen.json,8a2effd7fd949af275236dd95dcad1554225a130818c997dd7e0e7080de551bc,True
+default25_p0.5,metaworld_bin-picking,1,0,200,0.4,40.0,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_bin-picking.json,df6f29279116e0f220ac1e9f0eff986cd7588513a08d9903ad6ca0c28f670b66,True
+default25_p0.5,metaworld_box-close,1,0,200,0.82,82.0,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_box-close.json,91ed5c8c59f6a63baa94e19f2af3c259f0ba15992c7fbf8251079b0fbd2eac02,True
+default25_p0.5,metaworld_coffee-push,1,0,200,0.945,94.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_coffee-push.json,a017ebe8562cedc778c2dbeaa45c978601bd638a4c635f0d306c657c1641b911,True
+default25_p0.5,metaworld_dial-turn,1,0,200,0.775,77.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_dial-turn.json,8810e2e3f04237ce35bd0b08157a3a54a750ce1a915d660c746514bf2e014c5b,True
+default25_p0.5,metaworld_hand-insert,1,0,200,0.135,13.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_hand-insert.json,3527d0e26fc03c1f1e7dfd7e744fd19ee2f0cf5a9b0084c20abb28d62eca2cab,True
+default25_p0.5,metaworld_handle-pull,1,0,200,0.335,33.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_handle-pull.json,403043b916a45897942151589128687e6ad1cb5b04d0043d27416899eb6a99cf,True
+default25_p0.5,metaworld_handle-pull-side,1,0,200,0.715,71.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_handle-pull-side.json,3285b64632faa4fb94432fefbbb1d905deb34318e1124708e96725311fba58e0,True
+default25_p0.5,metaworld_lever-pull,1,0,200,0.765,76.5,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_lever-pull.json,5862d79e8d6da1aba300425de776e5e1f7f8627f443e7517decf240096f04234,True
+default25_p0.5,metaworld_peg-insert-side,1,0,200,0.68,68.0,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_peg-insert-side.json,1a111fdf7249cd7f81ea0aff2b4e5d4d8c13d283a1c98d50ad321fe72509cc80,True
+default25_p0.5,metaworld_pick-out-of-hole,1,0,200,0.34,34.0,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_pick-out-of-hole.json,0694a7c225e36209b5a9846a012a0e3112f7c67d973dbc66f308b939cc0bdf88,True
+default25_p0.5,metaworld_pick-place-wall,1,0,200,0.82,82.0,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_pick-place-wall.json,abd6a6f902f1f67800b2c0c05498c2f24dccac5699089f0b6d0b696688a3e5c8,True
+default25_p0.5,metaworld_reach-wall,1,0,200,0.575,57.49999999999999,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_reach-wall.json,30c727c444dd874731e3d9cf4615a842e5217488494691d354a515ce7a36ae77,True
+default25_p0.5,metaworld_shelf-place,1,0,200,0.6,60.0,experiments/results/ablations/v13_v10_fixed_one_one/full/seed1/metaworld_shelf-place.json,6d42629871b39be8975feb85cfdf0d26b09a0442c63b9658d47fc2c63d33c161,True

@@ -1,0 +1,15 @@
+{
+  "effective_date": "2026-10-11",
+  "future_training_batch_size": 128,
+  "latency_reference_gpu": "NVIDIA GeForce RTX 4090",
+  "latency_protocol": "existing_runner_wall_clock_per_call_episode_mean",
+  "render_backend": "egl",
+  "latency_aggregation": "arithmetic_mean_of_task_runner_episode_means",
+  "legacy_host_gpu_inventory": {
+    "local": "NVIDIA GeForce RTX 4090",
+    "remote": "NVIDIA GeForce RTX 4090",
+    "remote3": "NVIDIA GeForce RTX 3090"
+  },
+  "legacy_inventory_verified_date": "2026-10-11",
+  "legacy_inventory_note": "Explicit measured GPU identity takes precedence; unknown devices are excluded. The verified host inventory is only a labeled fallback for old results lacking GPU metadata."
+}

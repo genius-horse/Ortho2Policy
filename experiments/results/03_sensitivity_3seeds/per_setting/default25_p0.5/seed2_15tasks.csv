@@ -1,0 +1,16 @@
+group,task,training_seed,rollout_seed,episodes,success_rate,success_percent,source_result,source_sha256,reused_from_mainline
+default25_p0.5,adroit_door,2,0,200,0.61,61.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,adroit_pen,2,0,200,0.3575,35.75,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_bin-picking,2,0,200,0.41,41.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_box-close,2,0,200,0.81,81.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_coffee-push,2,0,200,0.965,96.5,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_dial-turn,2,0,200,0.795,79.5,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_hand-insert,2,0,200,0.21,21.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_handle-pull,2,0,200,0.3,30.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_handle-pull-side,2,0,200,0.73,73.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_lever-pull,2,0,200,0.785,78.5,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_peg-insert-side,2,0,200,0.66,66.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_pick-out-of-hole,2,0,200,0.34,34.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_pick-place-wall,2,0,200,0.805,80.5,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_reach-wall,2,0,200,0.6,60.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True
+default25_p0.5,metaworld_shelf-place,2,0,200,0.67,67.0,experiments/results/imports/mainline_seed2_20261026/seed2_53tasks.csv,61f7d1ed645b46f04fad9136ad3ac32dd70593deb7be89aa91181fd88bf62836,True

@@ -1,0 +1,15 @@
+task,main_seed1,single_proposal,single_time,single_both
+adroit_door,0.585,0.5825,0.5925,0.5525
+adroit_hammer,1.0,1.0,1.0,1.0
+adroit_pen,0.3925,0.3975,0.375,0.43
+metaworld_bin-picking,0.4,0.445,0.42,0.4
+metaworld_button-press,1.0,1.0,1.0,1.0
+metaworld_coffee-push,0.945,0.94,0.935,0.94
+metaworld_hand-insert,0.135,0.17,0.13,0.14
+metaworld_handle-pull,0.335,0.325,0.31,0.335
+metaworld_handle-pull-side,0.715,0.69,0.73,0.69
+metaworld_lever-pull,0.765,0.78,0.745,0.72
+metaworld_peg-insert-side,0.68,0.625,0.67,0.625
+metaworld_pick-out-of-hole,0.34,0.295,0.275,0.32
+metaworld_reach-wall,0.575,0.575,0.565,0.565
+metaworld_shelf-place,0.6,0.615,0.605,0.615

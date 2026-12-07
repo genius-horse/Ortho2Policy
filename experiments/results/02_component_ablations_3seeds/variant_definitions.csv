@@ -1,0 +1,9 @@
+variant,label_zh,bridge_timestep,bridge_noise_multiplier,coarse_rank,coefficient_loss_weight,basis_fixed,proposal_input_enabled,auxiliary_coarse_training_retained,training_coarse_times,training_fine_times,training_proposal_two_probability,training_fine_second_probability,mean_nfe
+main,完整主线,25,1.0,2,0.5,false,true,true,"[75, 50]","[25, 0]",0.5,0.5,2
+fixed_basis,固定基,25,1.0,2,0.5,true,true,true,"[75, 50]","[25, 0]",0.5,0.5,2
+full_rank,全维coarse,25,1.0,4,1.0,false,true,true,"[75, 50]","[25, 0]",0.5,0.5,2
+no_bridge_noise,去桥接噪声,25,0.0,2,0.5,false,true,true,"[75, 50]","[25, 0]",0.5,0.5,2
+single_proposal,单提案训练,25,1.0,2,0.5,false,true,true,"[75, 50]","[25, 0]",0.0,0.5,2
+single_time,单fine时间点训练,25,1.0,2,0.5,false,true,true,"[75, 50]",[25],0.5,0.0,2
+single_both,单提案及单fine时间点训练,25,1.0,2,0.5,false,true,true,"[75, 50]",[25],0.0,0.0,2
+without_input,去coarse提案输入,25,1.0,2,0.5,false,false,true,"[75, 50]","[25, 0]",0.5,0.5,1
